@@ -1,36 +1,121 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏥 Healthcare Website
 
-## Getting Started
+A modern, responsive **healthcare web application** built with **Next.js**, **React**, and **Tailwind CSS** to showcase medical services, departments, professionals, and provide an engaging user experience.
 
-First, run the development server:
+This project can be used as a healthcare landing platform for hospitals, clinics, or medical centers, and also serves as a solid foundation for building a complete healthcare management system.
 
-```bash
+---
+
+## 🚀 Features
+
+- Responsive design for desktop, tablet, and mobile
+- Clean and modern healthcare-focused UI
+- Multi-page layout (Home, Services, About, Contact, etc.)
+- Reusable and modular React components
+- Fast rendering using Next.js
+- Utility-first styling with Tailwind CSS
+- Easy deployment on Vercel or Netlify
+
+---
+
+## 📁 Project Structure
+
+Healthcare-Website/
+│
+├── app/ # Main Next.js application routes
+├── components/ # Reusable UI components
+├── lib/ # Helper utilities and shared logic
+├── public/ # Static assets (images, icons, fonts)
+├── styles/ # Global and custom styles
+│
+├── .gitignore
+├── next.config.ts # Next.js configuration
+├── package.json # Dependencies and scripts
+├── tailwind.config.ts # Tailwind CSS configuration
+├── tsconfig.json # TypeScript configuration
+└── README.md
+
+
+---
+
+## 🛠 Tech Stack
+
+- **Framework:** Next.js (React)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **UI:** Custom React Components
+- **Routing:** Next.js App Router
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+
+
+git clone https://github.com/Sabeeh-Dayyan/Healthcare-Website.git
+cd Healthcare-Website
+
+### 2. Install Dependencies
+npm install
+
+
+or
+
+yarn install
+
+### 3. Run the Development Server
 npm run dev
-# or
+
+
+or
+
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open your browser and navigate to:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+http://localhost:3000
 
-## Learn More
+## 📜 Available Scripts
+Script	Description
+npm run dev	Starts development server
+npm run build	Builds project for production
+npm run start	Runs production build
+npm run lint	Runs ESLint checks
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project is optimized for Next.js hosting platforms.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Recommended Platforms
+Vercel (official Next.js platform)
+Netlify
 
-## Deploy on Vercel
+Deployment steps:
+Push code to GitHub
+Import repository into hosting platform
+Auto-detect Next.js configuration
+Deploy 🚀
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🤝 Contributing
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Contributions are welcome and appreciated.
+Steps to contribute:
+Fork the repository
+Create a new branch (feature/your-feature-name)
+Commit your changes
+Push to your fork
+Open a Pull Request
+Please ensure clean code and meaningful commit messages.
+
+## 📝 License
+
+This project is licensed under the MIT License.
+You are free to use, modify, and distribute this project.
+
+🙌 Acknowledgements
+
+Built using Next.js, React, and Tailwind CSS
+Inspired by modern healthcare web platforms
+Thanks to the open-source community for tools and libraries
